@@ -42,8 +42,11 @@ Imagen 4. Ilustración modelo de sitio inducido
 Fuente: P. Flowers, K. Theopold, R. Langley, y W. R. Robinson, "Kinetics" en Chemistry 2e, OpenStax, Houston, TX, 2022, p. 697.
 
 Un ejemplo de este complejo enzima - sustrato se puede ver en la enzima lactato deshidrogenasa la cual tiene un sitio activo específico para sus sustratos: piruvato y lactato. Este complejo facilita la conversión de piruvato y lactato durante la respiración anaeróbica.
+
 Cuando las moléculas de sustrato entran al sitio activo de una enzima, son activadas para que reaccionen velozmente. Esta activación sucede, por ejemplo, mediante la transferencia de electrones en un enlace específico o por la distorsión de la molécula del sustrato al ajustarse, lo que la vuelve más reactiva. Tras la reacción, los productos se liberan, lo que permite que un nuevo sustrato se una.
+
 La actividad de una enzima se detiene si una molécula (inhibidor enzimático) se une fuertemente al sitio activo y bloquea la entrada del sustrato. Sustancias como los venenos nerviosos o metales tóxicos (plomo, mercurio) actúan de esta forma. Otros venenos se unen a una parte diferente de la enzima, deformando el sitio activo para que el sustrato ya no pueda encajar.
+
 Ambos modelos fueron primeramente descritos para las enzimas, sin embargo, no solo se aplican a estas sino también a otros sistemas similares al sistema enzima - sustrato en su complementariedad geométrica como en algunas catálisis heterogéneas con catalizadores sólidos, como el platino o la zeolita.
 
 Referencias de información:
