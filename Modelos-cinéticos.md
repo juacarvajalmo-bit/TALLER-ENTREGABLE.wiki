@@ -98,6 +98,9 @@ Genentech, una empresa fundada en 1976 en California, que fue pionera en biotecn
 
 Esta en el campo desde finales de los 70 e inicios de los 80 y actualmente trabaja generando medicamentos biológicos como insulina recombinante, hormonas de crecimiento y anticuerpos. 
 
+
+<img width="500" height="250" alt="image" src="https://github.com/user-attachments/assets/5a974053-c2ea-4ca3-869d-1fb01c908e7f" />
+
  
 
 6.3 Industria alimentaria 
@@ -108,6 +111,9 @@ Mejora de procesos con enzimas como lactasa, amilasas y proteasas.
 
 Esta sugre a partir de la empresa antes llaamda nozymes que luego se empecializo en enimas industriales. 
 
+<img width="500" height="250" alt="image" src="https://github.com/user-attachments/assets/813a0c15-4749-4a96-af64-8028d787a899" />
+
+
 6.4 Energía y ambiente 
 
 Producción de biocombustibles. 
@@ -115,6 +121,9 @@ Producción de biocombustibles.
 Biodegradación de contaminantes. 
 
 La  empresa Carbios fundada en 2011, desarrolla enzimas capaces de biodegradar plásticos PET y producir monómeros reciclables y desde 2013, iniciaron investigación en enzimas PETasas para hoy en dia generar plástico reciclado enzimáticamente (botellas 100% PET reciclado con enzimas) y aportar en tecnologías de biodegradación de residuos. 
+
+<img width="500" height="250" alt="image" src="https://github.com/user-attachments/assets/1a49a799-4244-4a80-adf7-1c4d55d8a4a7" />
+
 
 
 7. Referencias
@@ -155,10 +164,10 @@ La  empresa Carbios fundada en 2011, desarrolla enzimas capaces de biodegradar p
 
 [3]https://s2.ppllstatics.com/laverdad/www/multimedia/201811/24/media/cortadas/fascinante-kxhG-U601670279925SzG-624x385@La%20Verdad.jpg
 
-[4]
+[4]https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvvwGuPXoOEnRAwFoAd2kw-z5n8T-yBdMz2A&s
 
-[5]
+[5]https://www.shutterstock.com/shutterstock/photos/2446172779/display_1500/stock-photo-jakarta-april-genentech-inc-logo-signboard-is-an-american-biotechnology-corporation-2446172779.jpg
 
-[6]
+[6]https://www.3tres3.com/3tres3_common/publ_usuaris/16577.650w.webp?ts=
 
-[7]
+[7]https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGkgE41sAhY8PsCxbojtXF-jDt2eHGo_yRKg&s
