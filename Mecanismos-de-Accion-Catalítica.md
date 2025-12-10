@@ -5,9 +5,10 @@ Enzimas proviene del griego en que significa dentro y zyme que significa ferment
 Las enzimas son moléculas (usualmente proteínas), que controlan la velocidad de reacciones químicas dentro de compuestos biológicos importantes, es decir, son catalizadores dentro de los sistemas de seres vivos. Esto en consecuencia, significa que las enzimas son las responsables de que sucedan todas las transformaciones químicas necesarias para sostener el metabolismo de los organismos vivos, como la degradación de los nutrientes para obtener energía.
 Cada clase de enzima cumple una función específica, algunas de estas son:
 
-<img width="571" height="319" alt="image" src="https://github.com/user-attachments/assets/bf9620d0-e057-4906-9927-09eb200069ed" />
-
 Imagen 1. Clases de enzimas y sus funciones
+
+
+<img width="571" height="319" alt="image" src="https://github.com/user-attachments/assets/bf9620d0-e057-4906-9927-09eb200069ed" />
 
 Fuente: P. Flowers, K. Theopold, R. Langley, y W. R. Robinson, "Kinetics" en Chemistry 2e, OpenStax, Houston, TX, 2022, p. 697.
 Las enzimas suelen tener una estructura esférica y la parte específica que se dedica a la acción catalítica se denomina centro activo. 
