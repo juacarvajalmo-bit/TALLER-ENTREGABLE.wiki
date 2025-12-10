@@ -12,21 +12,27 @@ Imagen 1. Clases de enzimas y sus funciones
 Fuente: P. Flowers, K. Theopold, R. Langley, y W. R. Robinson, "Kinetics" en Chemistry 2e, OpenStax, Houston, TX, 2022, p. 697.
 Las enzimas suelen tener una estructura esférica y la parte específica que se dedica a la acción catalítica se denomina centro activo. 
 La molécula que se transforma gracias a la reacción química catalizada por una enzima se llama sustrato. Esta encaja de manera muy específica en el centro activo de una enzima. Cada enzima es específica de sustrato.
+
 Imagen 2. Ilustración unión enzima - sustrato.
+
 <img width="660" height="407" alt="image" src="https://github.com/user-attachments/assets/b230bb38-120a-4ecf-9900-32551f1694d1" />
 
 
 Fuente: “Induced Fit Enzyme Model | Definition, Theory & example - lesson | Study.com,” study.com. https://study.com/learn/lesson/induced-fit-enzyme-model-theory.html
 Para explicar este complejo de enzima - sustrato mediante el sitio activo, el bioquímico aleman Emil Fischer propuso el modelo de llave y cerradura para explicar la alta especificidad de las enzimas y los sustratos.
 Este es el modelo más simplificado, dado que sugiere que las formas moleculares del sustrato y el sitio activo son complementarios y por lo tanto encajan como una llave y una cerradura respectivamente.
+
 Imagen 3. Ilustración modelo de llave y cerradura
+
 <img width="360" height="305" alt="image" src="https://github.com/user-attachments/assets/2eb3eb6d-4c60-45e6-b642-03c35af19755" />
 
 
 Fuente: P. Flowers, K. Theopold, R. Langley, y W. R. Robinson, "Kinetics" en Chemistry 2e, OpenStax, Houston, TX, 2022, p. 697.
 Sin embargo, este modelo cuenta con un problema. Debido a su forma tan simplificada, no explica la estabilización del estado de transición que logran las enzimas.
 Es por esto que en 1958 el bioquímico Daniel E. Koshland propuso el modelo de sitio inducido. Este a diferencia del modelo de llave y cerradura sugiere que el sitio activo no es rígido, sino que el sitio activo es flexible hasta cierto punto, lo que significa que cambia su forma para acomodarse al sustrato. Esto no significa que el sitio activo sea completamente maleable, sino que sigue siendo específico para sustratos específicos dado que una enzima en particular solo cataliza una reacción particular.
+
 Imagen 4. Ilustración modelo de sitio inducido
+
 <img width="375" height="328" alt="image" src="https://github.com/user-attachments/assets/95b1b3e7-9008-4bf7-8aff-4fa7b5eb6543" />
 
 
