@@ -1,4 +1,5 @@
-Concepto
+1. Concepto:
+
 La pseudocinética se refiere a la simplificación matemática de la cinética de una reacción química en el cual se “abrevia” la ley de velocidad real asumiendo que la concentración de uno o más reactivos permanece prácticamente constante durante el experimento. Esta aproximación permite que una reacción compleja se comporte como si fuera de orden menor o más simple, típicamente de primer orden.
 
 La pseudocinética no modifica el mecanismo real; únicamente facilita el análisis cinético bajo condiciones experimentales específicas.
@@ -113,3 +114,13 @@ A + B ⇌ (rápido) C
  C → (lento) productos
 
 El equilibrio rápido se usa para expresar la concentración de C en función de A y B. Permite simplificar el modelo a una ley de velocidad efectiva.
+
+Fuentes:
+
+[1] J. Eilertsen, S. Schnell y S. Walcher, “The Michaelis–Menten Reaction at Low Substrate Concentrations: Pseudo‐First‐Order Kinetics and Conditions for Timescale Separation,” Bulletin of Mathematical Biology, vol. 86, Art. no. 16, 2024. Disponible en: https://pmc.ncbi.nlm.nih.gov/articles/PMC11069484/
+
+[2] D. Harvey, “Review of Chemical Kinetics,” en Analytical Chemistry 2.1, LibreTexts, 2016. Disponible en:[ https://chem.libretexts.org/](https://chem.libretexts.org/)
+
+[3] N. S. Walcher et al., “A geometric analysis of the quasi-steady-state approximation in enzyme kinetics,” arXiv preprint arXiv:1509.03153, 2015. Disponible en: https://arxiv.org/abs/1509.03153
+
+[4] “Enzymes: Basic Concepts and Kinetics,” docslib.org, capítulo 8. Disponible en:[ https://docslib.org/doc/3919362/chapter-8-enzymes-basic-concepts-and-kinetics](https://docslib.org/doc/3919362/chapter-8-enzymes-basic-concepts-and-kinetics?utm_source=chatgpt.com)
