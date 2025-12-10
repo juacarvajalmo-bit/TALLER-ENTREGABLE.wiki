@@ -38,23 +38,32 @@ Los catalizadores enzimáticos se usan en condiciones suaves de pH y temperatura
 ### Esquema
 Figura 1
 Representación gráfica – energía respecto progreso
-![energiaprogreso](https://libroelectronico.uaa.mx/_Media/figura-68-good_med_hr.jpeg)
-Tomada de “Mecanismo de acción de un catalizador”[jpeg]
-libroeletronico,[imagenfigura1](https://libroelectronico.uaa.mx/_Media/figura-68-good_med_hr.jpeg)
 
-Consecuencias sobre la catálisis
+<img width="595.2" height="442.8" alt="image" src="https://github.com/user-attachments/assets/1cd6c82c-18a3-4903-a0c3-a7b7c5ea1af3" />
+
+Tomada de “Mecanismo de acción de un catalizador”[jpeg]
+libroeletronico,https://libroelectronico.uaa.mx/_Media/figura-68-good_med_hr.jpeg
+
+### Consecuencias sobre la catálisis
 Velocidad de reacción, la catálisis aumenta la velocidad porque disminuye la energía de activación, lo que hace que más moléculas reaccionen en menos tiempo. Por otro lado, si los sitios activos se bloquean o desgastan, la reacción es mas lenta.
+
 Eficiencia catalítica, esto depende de la capacidad del catalizador de transformar la sustancia, cambios en la superficie (envenenamiento, sinterización, etc..) disminuyen el rendimiento por ciclo. Para que tenga buena eficiencia se necesita fácil acceso a los sitios activos.
+
 Reutilización del catalizador, esto depende de la estabilidad estructural y de la desactivación. En heterogéneos, la perdida de área superficial reduce la vida útil. Y en enzimas, la inhibición limita que sea reutilizable. Entre más estable sea un catalizador más ciclos catalíticos va a tener.  
+
 Equilibrio químico, la catálisis no modifica el equilibrio como tal, pero si puede modificar q el sistema lo alcance más rápido, es decir afecta directamente la cinética
-Ejemplos
-	Proceso Haber – Bosch 
-Es la síntesis de amoniaco y es importante debido a la producción masiva de fertilizantes, el catalizador es el hierro (Fe) el cual acelera la ruptura del nitrógeno molecular.
-	Hidrogenación de aceites (industria alimentaria)
-Es para la producción de margarinas y grasas semisólidas, el catalizador es el níquel (Ni) el cual acelera la adición de hidrogeno molecular a enlaces de aceites vegetales.
-	Hidratación de alquenos
-Es para la producción de alcoholes industriales, el catalizador es el ácido fosfórico, el cual estabiliza la molécula y aumenta la velocidad.
-Referencias
-	Fogler, H “Elements of Chemical reaction Engineering”
-	House, J. E. “Principles of Chemical Kinetics”
-	Levenspiel, O. “Chemical Reaction Engineering”
+
+### Ejemplos
+
+1. Proceso Haber – Bosch 
+
+    Es la síntesis de amoniaco y es importante debido a la producción masiva de fertilizantes, el catalizador es el hierro (Fe) el cual acelera la ruptura del nitrógeno molecular.
+
+2. Hidrogenación de aceites (industria alimentaria)
+
+    Es para la producción de margarinas y grasas semisólidas, el catalizador es el níquel (Ni) el cual acelera la adición de hidrogeno molecular a enlaces de aceites vegetales.
+
+3. Hidratación de alquenos
+
+    Es para la producción de alcoholes industriales, el catalizador es el ácido fosfórico, el cual estabiliza la molécula y aumenta la velocidad.
+
