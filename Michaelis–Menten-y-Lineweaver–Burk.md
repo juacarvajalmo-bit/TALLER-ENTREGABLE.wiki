@@ -10,7 +10,7 @@ La cinética enzimática estudia la velocidad de las reacciones catalizadas por 
 
 3. Modelo de Michaelis–Menten 
 
-<img width="94" height="59" alt="image" src="https://github.com/user-attachments/assets/3ac3f50e-a36a-4f23-b387-f3cf9fc4ea71" />
+<img width="470" height="290" alt="image" src="https://github.com/user-attachments/assets/3ac3f50e-a36a-4f23-b387-f3cf9fc4ea71" />
 
 
 3.1 Definición 
@@ -80,7 +80,7 @@ Diseño de inhibidores.
 
 Estudio del metabolismo de medicamentos. 
 
-	Esto visto en el campo actual, tenemos a la empresa Phizer , fundada en 1849 en Nueva York, siendo una de las primeras en usar modelos cinéticos para optimizar moléculas que actúan sobre enzimas del cuerpo o patógenos, creando medicamentos como inhibidores enzimáticos como lo son los antibióticos, antivirales y antiinflamatorios, la cual estuvo presente en la pandemia como vacuna para el COVID-19. 
+Esto visto en el campo actual, tenemos a la empresa Phizer , fundada en 1849 en Nueva York, siendo una de las primeras en usar modelos cinéticos para optimizar moléculas que actúan sobre enzimas del cuerpo o patógenos, creando medicamentos como inhibidores enzimáticos como lo son los antibióticos, antivirales y antiinflamatorios, la cual estuvo presente en la pandemia como vacuna para el COVID-19. 
 
 6.2 Biotecnología 
 
