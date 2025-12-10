@@ -36,11 +36,11 @@ Los catalizadores enzimáticos se usan en condiciones suaves de pH y temperatura
       Los productos formados se liberan y dejan los sitios activos (o las superficies) para seguir con el ciclo catalítico.
 
 ### Esquema
-   Figura 1
-   Representación gráfica – energía respecto progreso
-   ![energiaprogreso](https://libroelectronico.uaa.mx/_Media/figura-68-good_med_hr.jpeg)
-   Tomada de “Mecanismo de acción de un catalizador” [jpeg]
-   libroeletronico,[imagenfigura1](https://libroelectronico.uaa.mx/_Media/figura-68-good_med_hr.jpeg)
+Figura 1
+Representación gráfica – energía respecto progreso
+![energiaprogreso](https://libroelectronico.uaa.mx/_Media/figura-68-good_med_hr.jpeg)
+Tomada de “Mecanismo de acción de un catalizador”[jpeg]
+libroeletronico,[imagenfigura1](https://libroelectronico.uaa.mx/_Media/figura-68-good_med_hr.jpeg)
 
 Consecuencias sobre la catálisis
 Velocidad de reacción, la catálisis aumenta la velocidad porque disminuye la energía de activación, lo que hace que más moléculas reaccionen en menos tiempo. Por otro lado, si los sitios activos se bloquean o desgastan, la reacción es mas lenta.
