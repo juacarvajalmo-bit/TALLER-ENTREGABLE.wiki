@@ -118,6 +118,7 @@ La  empresa Carbios fundada en 2011, desarrolla enzimas capaces de biodegradar p
 
 
 7. Referencias
+7.1 Genrales.
 [1] L. Michaelis and M. L. Menten, “Die Kinetik der Invertinwirkung,” Biochem. Z., vol. 49, pp. 333–369, 1913.
 
 [2] A. Cornish-Bowden, “One hundred years of Michaelis–Menten kinetics,” Perspect. Sci., vol. 4, pp. 3–9, 2015.
@@ -145,3 +146,19 @@ La  empresa Carbios fundada en 2011, desarrolla enzimas capaces de biodegradar p
 [13] Novonesis, “About the Company,” 2024. 
 
 [14] Carbios, “Company Profile,” 2024. 
+
+7.2 Imagenes
+
+[1] https://www.bbc.com/mundo/noticias-55174020
+
+[2]https://alchetron.com/cdn/hans-lineweaver-1e4693de-ad64-4d43-8759-0bde782a11c-resize-750.png
+
+[3]https://s2.ppllstatics.com/laverdad/www/multimedia/201811/24/media/cortadas/fascinante-kxhG-U601670279925SzG-624x385@La%20Verdad.jpg
+
+[4]
+
+[5]
+
+[6]
+
+[7]
