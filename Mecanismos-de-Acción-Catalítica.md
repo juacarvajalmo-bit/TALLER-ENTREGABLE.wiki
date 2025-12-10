@@ -7,8 +7,6 @@ Las enzimas son moléculas (usualmente proteínas), que controlan la velocidad d
 Cada clase de enzima cumple una función específica, algunas de estas son:
 
 Imagen 1. Clases de enzimas y sus funciones
-<img width="574" height="261" alt="image" src="https://github.com/user-attachments/assets/0c51ad82-20d0-4be5-9529-d7ded1190812" />
-
 
 <img width="571" height="319" alt="image" src="https://github.com/user-attachments/assets/bf9620d0-e057-4906-9927-09eb200069ed" />
 
