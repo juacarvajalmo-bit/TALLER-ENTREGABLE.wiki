@@ -85,6 +85,9 @@ Estudio del metabolismo de medicamentos.
 
 Esto visto en el campo actual, tenemos a la empresa Phizer , fundada en 1849 en Nueva York, siendo una de las primeras en usar modelos cinéticos para optimizar moléculas que actúan sobre enzimas del cuerpo o patógenos, creando medicamentos como inhibidores enzimáticos como lo son los antibióticos, antivirales y antiinflamatorios, la cual estuvo presente en la pandemia como vacuna para el COVID-19. 
 
+<img width="500" height="250" alt="image" src="https://github.com/user-attachments/assets/2c1eb807-cfcf-4b79-81f3-8f2a07f6fd30" />
+
+
 6.2 Biotecnología 
 
 Optimización de bioprocesos. 
