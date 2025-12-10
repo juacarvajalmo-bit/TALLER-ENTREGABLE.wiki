@@ -17,7 +17,7 @@ La cinética enzimática estudia la velocidad de las reacciones catalizadas por 
 
 El modelo relaciona la velocidad inicial v con la concentración de sustrato [S]: 
 
-<img width="574" height="261" alt="image" src="https://github.com/user-attachments/assets/1515580b-3121-4b7f-a0e0-a6742e58833a" />
+<img width="285" height="130" alt="image" src="https://github.com/user-attachments/assets/1515580b-3121-4b7f-a0e0-a6742e58833a" />
 
 
 3.2 Parámetros principales 
