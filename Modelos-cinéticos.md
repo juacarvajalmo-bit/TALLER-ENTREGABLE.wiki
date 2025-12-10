@@ -115,3 +115,20 @@ Producción de biocombustibles.
 Biodegradación de contaminantes. 
 
 La  empresa Carbios fundada en 2011, desarrolla enzimas capaces de biodegradar plásticos PET y producir monómeros reciclables y desde 2013, iniciaron investigación en enzimas PETasas para hoy en dia generar plástico reciclado enzimáticamente (botellas 100% PET reciclado con enzimas) y aportar en tecnologías de biodegradación de residuos. 
+
+
+7. Referencias
+[1] L. Michaelis and M. L. Menten, “Die Kinetik der Invertinwirkung,” Biochem. Z., vol. 49, pp. 333–369, 1913.
+[2] A. Cornish-Bowden, “One hundred years of Michaelis–Menten kinetics,” Perspect. Sci., vol. 4, pp. 3–9, 2015.
+[3] D. L. Nelson and M. M. Cox, Lehninger Principles of Biochemistry, 7th ed. New York: W. H. Freeman, 2017.
+[4] H. Lineweaver and D. Burk, “The determination of enzyme dissociation constants,” J. Am. Chem. Soc., vol. 56, no. 3, pp. 658–666, 1934.
+[5] P. Doran, Bioprocess Engineering Principles, 2nd ed. Oxford: Academic Press, 2013.
+[6] P. F. Stanbury, A. Whitaker, and S. J. Hall, Principles of Fermentation Technology, 3rd ed. Oxford: Butterworth-Heinemann, 2017.
+[7] O. R. Fennema, Fennema’s Food Chemistry, 5th ed. Boca Raton: CRC Press, 2017.
+[8] Novonesis, “Technical Reports and Enzyme Data Sheets,” 2024. Available: https://www.novonesis.com/en
+[9] A. Singh and N. Singh, “Biofuel production using enzymes,” Biofuel Res. J., 2018.
+[10] Carbios, “Scientific Publications on PET Hydrolases,” 2024. 
+[11] Pfizer, “Company History,” 2024. Available: https://www.pfizer.com/about/history
+[12] Genentech, “Our Science History,” 2024. 
+[13] Novonesis, “About the Company,” 2024. 
+[14] Carbios, “Company Profile,” 2024. 
