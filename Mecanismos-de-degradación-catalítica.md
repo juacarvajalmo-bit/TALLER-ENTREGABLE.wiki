@@ -67,3 +67,182 @@ Equilibrio químico, la catálisis no modifica el equilibrio como tal, pero si p
 
     Es para la producción de alcoholes industriales, el catalizador es el ácido fosfórico, el cual estabiliza la molécula y aumenta la velocidad.
 
+
+***
+
+
+## SATURACIÓN CATALÍTICA COMO MECANISMO DE DESACTIVACIÓN
+
+### Introduccion
+
+   La desactivación catalítica es un proceso relevante en la química industrial, debido a que afecta la eficiencia de los catalizadores. En sistemas heterogéneos, el contacto entre reactivos y la superficie puede generar bloqueos o reducción de sitios activos (por ejemplo, saturación superficial).
+
+### Definición y fundamento teórico
+   
+   La saturación catalítica se define como el estado en el que los sitios activos están completamente ocupados en su superficie. Lo cual en teoría frenaría la absorción y como tal parando la actividad del catalizador. Su relación con la absorción da la oportunidad de explicarse con la ecuación de Langmuir. En condiciones de alta concentración, el sistema logra la saturación, y representando la absorción con la ecuación:
+
+<img width="131" height="54" alt="image" src="https://github.com/user-attachments/assets/46beb01f-d051-46f4-a031-266e2ed59518" />
+
+Donde θ es el cubrimiento superficial, K es la constante de absorción y C la concentración del reactivo.
+
+### Mecanismo de saturación
+1. Adsorción progresiva del reactivo en los sitios activos.
+2. Aumento del θ mientras aumenta la concentración del reactivo.
+3. Ocupación completa de sitios activos, impidiendo que haya mas moléculas.
+4. Disminución de la velocidad de reacción
+
+### Esquema 
+
+Figura 2
+Representación gráfica - saturación de una enzima
+
+<img width="381" height="137" alt="image" src="https://github.com/user-attachments/assets/175a03f9-7e6f-4699-9e20-2408cc57b2b1" />
+
+Tomada de “Saturación de una enzima” [jpeg] wiki,
+https://es.wikipedia.org/wiki/Archivo:Saturaci%C3%B3n_de_una_enzima.jpg
+
+### Ejemplos 
+En el proceso de craqueo catalítico de hidrocarburos, debido a la cantidad excesiva de compuestos pesados es fácil saturar los sitios activos del catalizador, reduciendo así la velocidad de la reacción (craqueo).
+
+En el tratamiento de emisiones con catalizadores Pt/Pd, la alta concentración de hidrocarburos y de CO pueden generar esa saturación.
+
+### Consecuencias
+* Perdida temporal de actividad catalítica.
+* Cambio de selectividad a productos no buscados. 
+* Mayor resistencia a actividad entre catalizador y reactivo.
+
+### Mitigación
+
+* Control de la concentración de los reactivos.
+* Optimizar las propiedades del catalizador (porosidad o área superficial)
+
+### Conclusión
+
+La saturación catalítica afecta directamente la cinética de la reacción química, esto al limitar los sitios activos disponibles, lo cual provoca una disminución de la velocidad de reacción y una posible falla en la precisión de procesos industriales.
+
+
+***
+
+## ENVENENAMIENTO CATALÍTICO, ADSORCIÓN IRREVERSIBLE DE ESPECIES INHIBIDORAS
+
+### Introducción
+
+El envenenamiento catalítico es un mecanismo importante de los sistemas homogéneos, esto ocurre cuando especies no esperadas presentes en el entorno se adsorben fuertemente en los sitios activos. Lo cual genera un problema en cinética de la reacción y su selectividad. 
+
+### Definición y fundamento teórico
+
+El envenenamiento catalítico se define como la adsorción selectiva e irreversible de moléculas inhibidoras en sitios activos. Algunas de estas especies que generan este envenenamiento son azufre (S), plomo (Pb), arsénico (As), mercurio (Hg). Los cuales suelen tener una afinidad por la superficie mas fuerte que la del reactivo. A diferencia de la inhibición reversible, el envenenamiento implica un bloqueo permanente en los sitios activos, este comportamiento se puede explicar con la ecuación de bloqueo simple o la adaptación de la ecuación de Hill.
+
+<img width="109" height="50" alt="image" src="https://github.com/user-attachments/assets/7e76be85-69f4-48b5-8589-3f24d44477e5" />
+
+Donde v es la velocidad real, v0 la velocidad en ausencia del “veneno”, I la concentración del inhibidor y KI la constante de adsorción del “veneno”.
+
+### Mecanismo de envenenamiento
+
+1. Contacto de la impureza con el catalizador. 
+2. Adsorción fuerte sobre los sitios activos. 
+3. Desplazamiento del reactivo.
+4. Desactivación parcial o total del catalizador.
+
+### Esquema
+
+Figura 3 Representación gráfica – envenenamiento de catalizadores
+
+<img width="376" height="187" alt="image" src="https://github.com/user-attachments/assets/3a9182bb-bcaa-498f-b77f-aef182c8b8a4" />
+
+Tomada de “Envenenamiento de catalizadores de metales preciosos” [jpeg] STANFORD ADVANCED MATERIALS, 
+https://www.samaterials.es/content/catalyst-poisoning-in-precious-metal-catalysts-causes-problems-and-solutions.html
+
+### Ejemplos 
+
+Envenenamiento de catalizadores de Pt por compuestos sulfurados, común en procesos de reformado catalítico.
+
+Desactivación de Ni por CO, afectando procesos de metano o hidrogenación.
+
+Envenenamiento por arsénico en catalizadores de craqueo y conversión de biomasa
+
+### Consecuencias
+
+* Reducción de la actividad catalítica
+* Normalmente irreversible del bloqueo.
+* Incremento en costos operativos (reemplazo de catalizadores)
+
+### Mitigación
+
+* Purificación de la alimentación
+* Uso y desarrollo de catalizadores tolerantes a venenos
+
+### Conclusión
+
+El envenenamiento catalítico afecta la estabilidad y eficiencia de los catalizadores industriales. La adsorción de ciertas especies puede generar perdidas de actividad catalizadora por lo que se hace necesario una búsqueda de métodos de control de este envenenamiento, ya sea con una purificación de la alimentación o con el uso de catalizadores tolerantes a los diferentes venenos.
+
+
+***
+
+
+## BLOQUEO CATALÍTICO, DESACTIVACIÓN POR PRODUCTOS O DEPÓSITOS SUPERFICALES
+
+### Introducción
+
+La desactivación catalítica por depósitos superficiales es un problema común en el sector industrial, el bloqueo catalítico ocurre cuando productos pesados se acumulan sobre los sitios activos, impidiendo su correcto funcionamiento. Este fenómeno es similar a la saturación, a diferencia que la saturación es reversible, y el bloqueo no lo es. 
+ 
+### Definición y fundamento teórico
+
+El bloqueo catalítico se define como la perdida de actividad del catalizador a causa de una ocupación física o química del sitio activo causado por productos pesados. A diferencia de la saturación la cual es un fenómeno temporal y reversible. Este fenómeno aumenta con reacciones secundarias y temperatura alta. La perdida de actividad del catalizador se puede explicar mediante una desactivación de tipo exponencial con la siguiente ecuación:
+
+<img width="99" height="29" alt="image" src="https://github.com/user-attachments/assets/abef75a1-3c14-4ed3-9317-602190ba77d9" />
+
+donde a(t) es la actividad en el tiempo y kd la constante de desactivación asociada al depósito. 
+
+### Mecanismo de bloqueo
+
+1. Formación de productos pesados
+2. Depósito progresivo  
+3. Bloqueo físico o químico.
+4. Disminución de la actividad catalítica
+
+### Esquema
+
+Figura 4
+Representación gráfica - bloqueo de catalizadores
+
+<img width="374" height="151" alt="image" src="https://github.com/user-attachments/assets/116e4db6-1338-4e49-85a6-1fd75b8e61a0" />
+
+Tomada de “Mecanismos de desactivación de catalizadores heterogéneos” [jpeg] , https://www.scielo.org.mx/scielo.php?script=sci_arttext&pid=S2448-56912021000100005 
+
+### Ejemplos 
+
+En el craqueo catalítico fluidizado (FCC) se forma coque (combustible sólido) que recubre los sitios activos del catalizador, causando perdida de actividad.
+
+En el reformado con vapor de metano, el depósito de carbono provoca la obstrucción de poros y la inactivación progresiva del catalizador metálico.
+
+### Consecuencias
+
+* Obstrucción de poros y reducción de superficie accesible
+* Reducción de la actividad catalítica
+* Incremento en temperatura o flujo para compensar
+
+### Mitigación
+
+* Regeneración térmica y oxidativa, usada para eliminar depósitos
+* Catalizadores mas resistentes con modificaciones estructurales
+* Control de temperatura con balance hidrogeno / carbono.
+* Optimización en los poros.
+
+### Conclusión
+
+El bloqueo catalítico es un mecanismo de desactivación que ocurre en múltiples procesos industriales debido a la acumulación de depósitos que inutilizan sitios activos. Puede llegar a provocar pérdidas económicas significativas y una mayor demanda energética en los procesos industriales. El entendimiento de este tema puede ayudar a adoptar estrategias de mitigación adecuadas.
+
+
+***
+
+
+## Referencias 
+
+1. Bartholomew, C (2001). Mechanisms of catalyst deactivation
+2. Boudart, M & Mariadassou (2014) Kinetics of Heterogeneus Catalysis
+3. Levenspiel, O (1999) Chemical Reaction Engineering
+4. Fogler, H (2016). Elements of chemical reaction engineering
+5. Satterfield, C (1991) Heterogenous catalysis in industrial practice
+6. House, J. E.  (1997) Principles of Chemical Kinetics
+
