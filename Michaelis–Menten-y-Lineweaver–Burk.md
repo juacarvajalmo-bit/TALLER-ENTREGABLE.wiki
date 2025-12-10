@@ -1,0 +1,107 @@
+
+
+1. Introducción 
+
+Los modelos cinéticos que describen cómo una enzima transforma un sustrato en producto según la concentración disponible, son principalmente dos modelos clásicos utilizados en bioquímica llamadospor un lado Michaelis–Menten con su representación lineal Lineweaver–Burk. 
+
+2. ¿Qué es la cinética enzimática? 
+
+La cinética enzimática estudia la velocidad de las reacciones catalizadas por enzimas, para comprender mecanismos de reacción, optimizar procesos industriales, comparar eficiencia entre enzimas, diseñar fármacos e inhibidores. 
+
+3. Modelo de Michaelis–Menten 
+
+3.1 Definición 
+
+El modelo relaciona la velocidad inicial v con la concentración de sustrato [S]: 
+
+v = Vmax·[S] / (Km + [S]) 
+
+3.2 Parámetros principales 
+
+Vmax: velocidad máxima alcanzable. 
+
+Km: concentración de sustrato donde v = Vmax/2; refleja afinidad E–S. 
+
+3.3 Suposiciones básicas 
+
+Estado estacionario del complejo ES. 
+
+[S] ≫ [E]. 
+
+Se mide únicamente la velocidad inicial. 
+
+ 
+
+4. Historia 
+
+4.1 Desarrollo del modelo (1913) 
+
+Leonor Michaelis y Maud Menten propusieron el modelo matemático que explica la dependencia entre velocidad y concentración de sustrato. 
+
+4.2 Representación lineal (1934) 
+
+Lineweaver y Burk introdujeron la gráfica de doble recíproco para facilitar la estimación experimental de Km y Vmax. 
+
+ 
+
+5. Lineweaver–Burk 
+
+5.1 Ecuación linealizada 
+
+1/v = (Km/Vmax)(1/[S]) + (1/Vmax) 
+
+5.2 Uso 
+
+Permite obtener Km y Vmax mediante una recta: 
+
+Pendiente: Km/Vmax 
+
+Intersección: 1/Vmax 
+
+5.3 Limitaciones 
+
+Amplifica errores experimentales. 
+
+Sesga datos a bajas concentraciones de sustrato. 
+
+Actualmente se reemplaza por regresión no lineal. 
+
+ 
+
+6. Aplicaciones en la industria 
+
+6.1 Farmacéutica 
+
+Diseño de inhibidores. 
+
+Estudio del metabolismo de medicamentos. 
+
+	Esto visto en el campo actual, tenemos a la empresa Phizer , fundada en 1849 en Nueva York, siendo una de las primeras en usar modelos cinéticos para optimizar moléculas que actúan sobre enzimas del cuerpo o patógenos, creando medicamentos como inhibidores enzimáticos como lo son los antibióticos, antivirales y antiinflamatorios, la cual estuvo presente en la pandemia como vacuna para el COVID-19. 
+
+6.2 Biotecnología 
+
+Optimización de bioprocesos. 
+
+Empleo de enzimas inmovilizadas. 
+
+Genentech, una empresa fundada en 1976 en California, que fue pionera en biotecnología moderna y producción de proteínas recombinantes utiliza cinética enzimática para optimizar bioprocesos, fermentación, expresión de enzimas y estandarizar enzimas inmovilizadas. 
+
+Esta en el campo desde finales de los 70 e inicios de los 80 y actualmente trabaja generando medicamentos biológicos como insulina recombinante, hormonas de crecimiento y anticuerpos. 
+
+ 
+
+6.3 Industria alimentaria 
+
+Mejora de procesos con enzimas como lactasa, amilasas y proteasas. 
+
+ Novonesis es una empresa especialiadaza en enzimas para alimentos: lactasa, amilasas, proteasas, pectinasas, siendo la lider mundial en el cmapo de produccion. 
+
+Esta sugre a partir de la empresa antes llaamda nozymes que luego se empecializo en enimas industriales. 
+
+6.4 Energía y ambiente 
+
+Producción de biocombustibles. 
+
+Biodegradación de contaminantes. 
+
+La  empresa Carbios fundada en 2011, desarrolla enzimas capaces de biodegradar plásticos PET y producir monómeros reciclables y desde 2013, iniciaron investigación en enzimas PETasas para hoy en dia generar plástico reciclado enzimáticamente (botellas 100% PET reciclado con enzimas) y aportar en tecnologías de biodegradación de residuos. 
