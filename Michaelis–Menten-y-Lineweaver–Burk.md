@@ -10,8 +10,6 @@ La cinética enzimática estudia la velocidad de las reacciones catalizadas por 
 
 3. Modelo de Michaelis–Menten 
 
-<img width="470" height="290" alt="image" src="https://github.com/user-attachments/assets/3ac3f50e-a36a-4f23-b387-f3cf9fc4ea71" />
-
 
 3.1 Definición 
 
@@ -41,6 +39,9 @@ Se mide únicamente la velocidad inicial.
 4.1 Desarrollo del modelo (1913) 
 
 Leonor Michaelis y Maud Menten propusieron el modelo matemático que explica la dependencia entre velocidad y concentración de sustrato. 
+
+<img width="470" height="290" alt="image" src="https://github.com/user-attachments/assets/3ac3f50e-a36a-4f23-b387-f3cf9fc4ea71" />
+
 
 4.2 Representación lineal (1934) 
 
