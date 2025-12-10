@@ -45,10 +45,9 @@ Leonor Michaelis y Maud Menten propusieron el modelo matemático que explica la 
 
 4.2 Representación lineal (1934) 
 
-<img width="470" height="290" alt="image" src="https://github.com/user-attachments/assets/47e83480-aca6-4291-aa6d-ea8d99597725" />
-
-
 Lineweaver y Burk introdujeron la gráfica de doble recíproco para facilitar la estimación experimental de Km y Vmax. 
+
+<img width="470" height="290" alt="image" src="https://github.com/user-attachments/assets/47e83480-aca6-4291-aa6d-ea8d99597725" />
 
  
 
